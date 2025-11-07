@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Actividad Cronómetro</title>
+    <link rel="stylesheet" href="css/cronometro.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- PARTE 1 -->
+    <div>
+        <h2>Parte 1 - Cronómetro individual</h2>
+        <div class="cronometro" id="cronometro1">
+            <p>Ingrese el tiempo (segundos):</p>
+            <input type="number" id="tiempoInput" min="1" value="10">
+            <div class="tiempo" id="tiempo1">00 : 00</div>
+            <div class="botones">
+                <button id="iniciar1">Iniciar</button>
+                <button id="pausar1">Pausar</button>
+                <button id="reiniciar1">Reiniciar</button>
+            </div>
+            <div class="estado" id="estado1">En pausa</div>
+        </div>
+    </div>
+
+    <!-- PARTE 2 -->
+    <div>
+        <h2>Parte 2 - Tres cronómetros simultáneos</h2>
+        <button id="iniciarTodos">▶ Iniciar los 3</button>
+        <div class="grupo3">
+            <div class="cronometro">
+                <div class="tiempo" id="tiempo2">00 : 00</div>
+                <div class="estado" id="estado2">En pausa</div>
+            </div>
+
+            <div class="cronometro">
+                <div class="tiempo" id="tiempo3">00 : 00</div>
+                <div class="estado" id="estado3">En pausa</div>
+            </div>
+
+            <div class="cronometro">
+                <div class="tiempo" id="tiempo4">00 : 00</div>
+                <div class="estado" id="estado4">En pausa</div>
+            </div>
+        </div>
+    </div>
+    <script src="js/cronometro.js"></script>
+</body>
+
+</html>
